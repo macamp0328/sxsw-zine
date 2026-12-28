@@ -17,7 +17,10 @@
     "seed": "ts-node --project tsconfig.prisma.json prisma/seed.ts"
   },
   "overrides": {
-    "postcss": "^8.5.10"
+    "postcss": "^8.5.23",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.8"
+    }
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1048.0",
@@ -27,7 +30,7 @@
     "@vercel/speed-insights": "^2.0.0",
     "@zip.js/zip.js": "^2.7.45",
     "clsx": "^2.1.1",
-    "next": "^15.5.18",
+    "next": "^15.5.31",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "ua-parser-js": "^1.0.38"
@@ -48,11 +51,11 @@
     "eslint": "^8",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-airbnb-typescript": "^18.0.0",
-    "eslint-config-next": "^15.5.7",
+    "eslint-config-next": "^15.5.31",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-import": "^2.29.1",
     "eslint-plugin-jest": "^27.9.0",
-    "eslint-plugin-jest-dom": "^5.2.0",
+    "eslint-plugin-jest-dom": "^5.5.0",
     "eslint-plugin-jest-formatting": "^3.1.0",
     "eslint-plugin-jsx-a11y": "^6.8.0",
     "eslint-plugin-playwright": "^1.5.4",
@@ -65,10 +68,10 @@
     "eslint-plugin-testing-library": "^6.2.0",
     "eslint-plugin-unused-imports": "^3.1.0",
     "exif-reader": "^2.0.3",
-    "postcss": "^8.5.10",
+    "postcss": "^8.5.23",
     "prettier": "^3.2.5",
     "prisma": "^5.22.0",
-    "sharp": "^0.33.3",
+    "sharp": "^0.35.6",
     "tailwindcss": "^3.4.0",
     "ts-node": "^10.9.2",
     "tsx": "^4.22.0",
