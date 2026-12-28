@@ -2,6 +2,9 @@
   "name": "sxsw-zine",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "next dev --turbo",
     "build": "prisma generate && next build",

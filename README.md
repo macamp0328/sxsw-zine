@@ -21,7 +21,8 @@ Currently deployed at: https://campmiles.com
 ## Local Development
 
 Local testing is a project requirement. Start with the checked-in sample photo
-mode, then switch to S3 mode when you need production-like image behavior.
+mode, then switch to S3 mode when you need production-like image behavior. Use
+Node 22, the version CI and Vercel run (set by `engines` in `package.json`).
 
 ```bash
 cp .env.example .env.local
