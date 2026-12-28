@@ -6,6 +6,9 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
 jobs:
   verify:
     # Pinned: ubuntu-latest is now 26.04, which Playwright 1.59 does not support.
