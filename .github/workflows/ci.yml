@@ -8,7 +8,9 @@ on:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest is now 26.04, which Playwright 1.59 does not support.
+    # Return to ubuntu-latest after upgrading Playwright.
+    runs-on: ubuntu-24.04
 
     env:
       DATABASE_URL: postgresql://postgres:postgres@localhost:5432/sxsw_zine?schema=public
