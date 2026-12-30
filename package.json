@@ -36,7 +36,7 @@
     "next": "^15.5.31",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
-    "ua-parser-js": "^1.0.38"
+    "ua-parser-js": "^1.0.42"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.2.1",
